@@ -1,0 +1,38 @@
+body{
+    background-color:black;
+    font-family:arial, sans-serif;
+}
+h1{
+    color:white;
+    text-align:center;
+}
+.success{
+    color:lime;
+}
+.danger{
+    color:red;
+}
+.warning{
+    color:yellow;
+}
+#dashboard-title{
+    color:cyan;
+    font-size:40px;
+}
+.important{
+    font-weight:bold;
+    font-size:24px;
+}
+.large{
+    font-size:28px;
+}
+.centered{
+    text-align:center;
+}
+.hidden{
+    display:none;
+}
+#dashboard-title{
+    color:purple;
+    font-size:40px;
+}
