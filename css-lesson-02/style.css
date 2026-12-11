@@ -36,3 +36,13 @@ h1{
     color:purple;
     font-size:40px;
 }
+.security-card{
+    background-color:lightblue;
+    padding:25px;
+    margin:20px;
+    border:3px solid darkblue;
+    border-radius:15px;
+    width:350px;
+    box-sizing:border-box;
+    
+}
